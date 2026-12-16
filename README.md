@@ -9,7 +9,7 @@
 
 ## 🚀 Skills & Interests
 
-👨🏻‍💻 **Languages**: Python, C, C++, C#  
+👨🏻‍💻 **Languages**: C, C++, C#, Python  
 🛠️ **Tools**: Git, Docker, Godot, Unity, Claude Code
 
 ---
@@ -24,4 +24,4 @@
 
 📲 [LinkedIn](www.linkedin.com/in/killian-quintin-85b6aa2a8)  
 📁 [Portfolio](https://quintin-killian.github.io)  
-📫 Email: killian.quintin@epitech.eu
+📫 Email: [killian.quintin@epitech.eu](mailto:killian.quintin@epitech.eu)

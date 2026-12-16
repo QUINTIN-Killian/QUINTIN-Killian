@@ -10,7 +10,7 @@
 ## 🚀 Skills & Interests
 
 👨🏻‍💻 **Languages**: Python, C, C++, C#  
-🛠️ **Tools**: Git, Docker, Godot, Unity
+🛠️ **Tools**: Git, Docker, Godot, Unity, Claude Code
 
 ---
 
